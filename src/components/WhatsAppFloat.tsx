@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 export function WhatsAppFloat() {
   return (
     <motion.a
-      href="https://wa.me/919871941444?text=Hello%20Vanderbilt%20BioPhotonics%20Team%2C%20I%20would%20like%20to%20inquire%20about%20biophotonics%20grants%20and%20collaborations."
+      href="https://wa.me/917505717444?text=Hello%20Vanderbilt%20BioPhotonics%20Team%2C%20I%20would%20like%20to%20inquire%20about%20biophotonics%20grants%20and%20collaborations."
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with us on WhatsApp"
