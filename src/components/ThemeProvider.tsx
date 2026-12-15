@@ -5,6 +5,7 @@ import React, { createContext, useContext, useEffect, useState } from "react";
 export type ThemeMode = "light" | "dark";
 export type ColorTheme =
   | "orange"
+  | "dark-orange"
   | "amber"
   | "cyan"
   | "emerald"
@@ -18,6 +19,7 @@ export type ColorTheme =
 
 export const COLOR_THEMES: { id: ColorTheme; label: string; hex: string; isGradient?: boolean }[] = [
   { id: "orange", label: "Orange", hex: "#f97316" },
+  { id: "dark-orange", label: "Dark Orange", hex: "#ff4500" },
   { id: "amber", label: "Solar Yellow", hex: "#eab308" },
   { id: "cyan", label: "Cyan", hex: "#06b6d4" },
   { id: "emerald", label: "Emerald", hex: "#10b981" },

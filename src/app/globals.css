@@ -19,6 +19,19 @@ html[data-color="orange"] {
   --muted-light: #7c2d12;
 }
 
+html[data-color="dark-orange"] {
+  --accent: #ff4500;
+  --accent-strong: #c83200;
+  --accent-soft: #ff8a50;
+  --accent-rgb: 255, 69, 0;
+  --bg-light: #fffaf7;
+  --bg-light-2: #fff2eb;
+  --bg-light-3: #ffe4d6;
+  --border-light: rgba(255, 69, 0, 0.26);
+  --heading-light: #3b0d00;
+  --muted-light: #8a2400;
+}
+
 html[data-color="amber"] {
   --accent: #eab308;
   --accent-strong: #ca8a04;
